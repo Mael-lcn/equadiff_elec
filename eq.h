@@ -1,0 +1,2 @@
+
+float eq(int);
